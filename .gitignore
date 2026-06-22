@@ -1,0 +1,31 @@
+# For PCBs designed using KiCad: https://www.kicad.org/
+# Format documentation: https://kicad.org/help/file-formats/
+
+# Temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*-backups/
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*_flymake.sch
+*_flymake.kicad_sch
+
+# Netlist files (comment out if you need these)
+# *.net
+
+# Autorouter files (comment out if you need these)
+*.dsn
+*.ses
+*.fse
+
+# KiCad metadata
+fp-info-cache
+
+# eeschema hierarchy backup
+_saved_*

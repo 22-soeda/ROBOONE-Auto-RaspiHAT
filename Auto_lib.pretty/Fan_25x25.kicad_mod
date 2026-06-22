@@ -1,0 +1,117 @@
+(footprint "Fan_25x25"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "F"
+		(at 0 -15.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "23c006c4-131f-4e78-b1ca-8b820dfc0c38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Fan_25x25"
+		(at 0 -15.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a00ba584-ba04-4af1-8a23-fd5fce734f44")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c470596a-faa5-4f05-8d3b-a0de354317be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "466818f3-a30a-4b4b-bc99-f12fd7d3cfad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -12.5 -12.5)
+		(end 12.5 12.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b25c3695-3a94-414b-b83e-512278c5db81")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -14 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7e56c14b-8741-4310-92e5-fb8617748852")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -10 -10)
+		(size 1 1)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "faeab57b-40f9-41f1-a58b-d8d67fc281c8")
+	)
+	(pad "" np_thru_hole circle
+		(at -10 10)
+		(size 1 1)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d3f1c8d1-770f-4ac3-b28c-e5b5879d00ff")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4.5 4.5)
+		(drill 20)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6cc3ec67-2569-4681-8f75-c4876292761c")
+	)
+	(pad "" np_thru_hole circle
+		(at 10 -10)
+		(size 1 1)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "072ee27a-4ba9-4015-96a5-12b1e441cbbb")
+	)
+	(pad "" np_thru_hole circle
+		(at 10 10)
+		(size 1 1)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "215e1aab-6553-4d3e-9f4b-cf19162404b9")
+	)
+	(embedded_fonts no)
+)
