@@ -29,3 +29,37 @@ fp-info-cache
 
 # eeschema hierarchy backup
 _saved_*
+
+# --- 製造用出力（fabrication / assembly outputs）---
+# ガーバー
+*.gbr
+*.gbrjob
+*.gbl
+*.gbs
+*.gbp
+*.gbo
+*.gtl
+*.gts
+*.gtp
+*.gto
+*.gm1
+*.gko
+*.gpi
+# ドリル
+*.drl
+*.xln
+*.rpt
+# BOM・部品配置（実装指示）
+*.csv
+*.pos
+# 製造データの出力先・提出用アーカイブ
+gerbers*/
+fab/
+fabrication/
+production/
+jlcpcb/
+*.zip
+
+# --- KiCad のロック・自動保存 ---
+*.lck
+\#auto_saved_files\#
